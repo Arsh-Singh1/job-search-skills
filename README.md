@@ -86,6 +86,8 @@ The helper is one file, [`scripts/jobs.py`](scripts/jobs.py), Python standard li
 
 - [app-marketing-skills](https://github.com/Arsh-Singh1/app-marketing-skills): ASO audits, App Store keywords, screenshots and launch plans for app founders.
 - [content-marketing-skills](https://github.com/Arsh-Singh1/content-marketing-skills): viral hooks, reel scripts, an AI reel generator, YouTube transcripts and more.
+- [lead-generation-skills](https://github.com/Arsh-Singh1/lead-generation-skills): find B2B leads from free data, cold email that gets replies, deliverability.
+- [local-business-marketing-skills](https://github.com/Arsh-Singh1/local-business-marketing-skills): Google Business Profile, Google reviews, local SEO and a mobile landing page test for local businesses.
 - ⭐ Star this repo to hear about new packs.
 
 ## Contributing
