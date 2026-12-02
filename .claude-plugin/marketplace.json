@@ -1,0 +1,18 @@
+{
+  "name": "job-search-skills",
+  "owner": {
+    "name": "ApsteQ (Arsh Singh)",
+    "url": "https://apsteq.com"
+  },
+  "metadata": {
+    "description": "AI job search skills for Claude Code, Codex and AI agents: job finder, resume tailoring, cover letters, application tracker, interview prep, LinkedIn profile, networking and salary negotiation",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "job-search-skills",
+      "description": "9 job search skills: find and score real jobs from free sources, tailor your resume, write cover letters, track applications in Google Sheets, prep interviews, fix your LinkedIn, get referrals, negotiate salary. No API keys. By ApsteQ.",
+      "source": "./"
+    }
+  ]
+}

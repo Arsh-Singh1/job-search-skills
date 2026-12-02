@@ -1,0 +1,10 @@
+{
+  "name": "job-search-skills",
+  "version": "1.0.0",
+  "description": "AI job search skills: job finder, resume tailor, cover letter, application tracker, interview prep, LinkedIn profile, networking, salary negotiation. By ApsteQ.",
+  "author": { "name": "ApsteQ (Arsh Singh)", "url": "https://apsteq.com" },
+  "homepage": "https://apsteq.com",
+  "repository": "https://github.com/Arsh-Singh1/job-search-skills",
+  "license": "MIT",
+  "keywords": ["job-search", "ai-job-search", "resume", "cover-letter", "interview-prep", "claude-skills", "agent-skills"]
+}

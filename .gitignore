@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env*
+job-search-profile.md
+resume*.md
+job-*.csv
+jobs*.csv
+*.pdf
+*.docx
