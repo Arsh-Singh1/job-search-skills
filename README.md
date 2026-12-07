@@ -1,6 +1,6 @@
 # Job Search Skills for Claude Code, Codex and AI agents
 
-**Free AI job search skills that turn your AI agent into a career coach and job-hunting assistant.** Find real jobs from free sources and score them against what you want, tailor your resume for each one, write cover letters, track applications in Google Sheets, prepare for interviews, fix your LinkedIn, get referrals and negotiate your salary.
+**9 free AI job search skills that turn your AI agent into a career coach and job-hunting assistant.** Find real jobs from free sources and score them against what you want, tailor your resume for each one, write cover letters, track applications in Google Sheets, prepare for interviews, fix your LinkedIn, get referrals and negotiate your salary.
 
 Built by [ApsteQ](https://apsteq.com) from the job-search system we built and use ourselves. Made by [Arsh Singh](https://github.com/Arsh-Singh1).
 
@@ -56,6 +56,24 @@ Then:
 | [linkedin-profile](skills/linkedin-profile) | Headline, About, experience and Open to Work set up so recruiters find you | "Fix my LinkedIn" |
 | [networking-outreach](skills/networking-outreach) | Who to contact, plus referral requests and messages that get replies | "Help me get a referral at Acme" |
 | [salary-negotiation](skills/salary-negotiation) | Researched pay range, scripts for expectations and countering an offer | "I got an offer, help me negotiate" |
+
+## Use one skill by name
+
+You don't have to remember names: ask in plain English and your agent picks the right skill. To call one directly:
+
+| Where | How |
+|---|---|
+| Claude Code (installed with `npx skills` or by hand) | Type `/resume-tailor`, or say "Use the resume-tailor skill" |
+| Claude Code (installed as a plugin) | Type `/job-search-skills:resume-tailor` |
+| Codex, Cursor, Gemini CLI and others | Say "Use the resume-tailor skill" |
+
+Example: *"Use the resume-tailor skill. Tailor my resume for this job: <paste the link>"*
+
+**Want only one skill?** Install just that one:
+```bash
+npx skills add Arsh-Singh1/job-search-skills --skill resume-tailor
+```
+Add `-g` to install it for every project on your computer, or `--list` to see all 9 skills first.
 
 ## Where the jobs come from
 
